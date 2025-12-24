@@ -1,16 +1,64 @@
-# product_task
+# 🛍️ Mini E-commerce Flutter App
 
-A new Flutter project.
+A simple and clean mini e-commerce application built using **Flutter** and **Riverpod** as part of a machine test.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📦 Product listing from **FakeStore API**
+- 🔍 Product search functionality
+- 📄 Product detail screen
+- 🛒 Add to cart with quantity management
+- ❤️ Wishlist (add / remove products)
+- 💰 Total price calculation
+- 🛍️ Buy Now button (UI flow)
+- 🔔 User feedback using SnackBar (toast-like)
+- 🎨 Clean UI with Red–White–Black–Green theme
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🧠 Architecture & State Management
+
+- **State Management:** Riverpod
+- **Providers Used:**
+  - `FutureProvider` – Fetch products from API
+  - `StateNotifierProvider` – Cart state
+  - `StateNotifierProvider` – Wishlist state
+- **Clean separation** of UI, state, models, and services
+
+---
+lib/
+├── model/
+│ └── product_model.dart
+├── providers/
+│ ├── product_provider.dart
+│ ├── cart_provider.dart
+│ └── wishlist_provider.dart
+├── screens/
+│ ├── product_list_screen.dart
+│ ├── product_detail_screen.dart
+│ ├── cart_screen.dart
+│ └── wishlist_screen.dart
+├── services/
+│ └── api_service.dart
+└── main.dart
+
+---
+
+## 🌐 API Used
+
+- FakeStore API  
+  https://fakestoreapi.com/products
+
+---
+
+## 🚀 How to Run the Project
+
+1. Clone the repository
+```bash
+git clone https://github.com/Sreashna/product_task.git
+
+
+## 📂 Folder Structure
+

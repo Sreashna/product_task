@@ -59,6 +59,3 @@ lib/
 ```bash
 git clone https://github.com/Sreashna/product_task.git
 
-
-## 📂 Folder Structure
-
